@@ -10,6 +10,7 @@ The PWABuilder VSCode extension is the easiest way to turn VSCode into the best 
 - [Validate that your PWA is installable in the browser and is ready to publish to the app stores](https://github.com/pwa-builder/pwabuilder-vscode/wiki/Validate-your-PWA)
 - [Learn more about the features of the Web Manifest to enable new features in your PWA](https://github.com/pwa-builder/pwabuilder-vscode/wiki/Learn-more-about-the-features-of-the-Web-Manifest)
 - Use our snippets to quickly and easily implement native features that can improve the User Experience of your PWA
+- [FAQ](https://github.com/pwa-builder/pwabuilder-vscode/wiki/FAQ)
 
 The quickest way to get started with the extension is by opening the PWABuilder panel. This can be done by clicking the PWABuilder icon on the left side of VSCode:
 
