@@ -5,6 +5,12 @@ Want to start building a new PWA? Don't want to spend hours setting up you're co
 - At the bottom of VSCode, you should now see a `Start new PWA` button. Tap this button and follow the prompts to generate a new PWA.
 - Your PWA will open in its own Window, with all the dependencies installed and ready to start coding.
 
+![A screenshot of the command in the command panel](https://github.com/pwa-builder/pwabuilder-vscode/blob/main/resources/quick-actions.png)
+
 ## Option #2
 - Tap ctrl+shift+p
 - Type `PWABuilder: New PWA` in the input. This will start the same process as above.
+
+![A screenshot of the command in the command panel](https://github.com/pwa-builder/pwabuilder-vscode/blob/main/resources/start_new.png)
+
+After generating your app, you are now ready to start coding! Check out the [pwa-starter docs](https://aka.ms/starter-docs)
