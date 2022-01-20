@@ -13,6 +13,8 @@ The PWABuilder VSCode extension is the easiest way to turn VSCode into the best 
 - [FAQ](https://github.com/pwa-builder/pwabuilder-vscode/wiki/FAQ)
 - [Tutorials](https://github.com/pwa-builder/pwabuilder-vscode/wiki/Tutorials)
 
+## Get Started
+
 The quickest way to get started with the extension is by opening the PWABuilder panel. This can be done by clicking the PWABuilder icon on the left side of VSCode:
 
 ![The PWABuilder icon on the right side of the VSCode Window](https://github.com/pwa-builder/pwabuilder-vscode/blob/main/resources/icon-view.png)
