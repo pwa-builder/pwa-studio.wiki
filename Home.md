@@ -1,4 +1,4 @@
-## Welcome to the PWA Studio Code Extension Documentation! :fireworks:
+## Welcome to the PWA Studio Code Extension Documentation!
 
 The PWA Studio Code Extension brings commands and interface to VSCode that are specific to developing progressive web applications, turning your go-to developer environment into a PWA workshop. The extension includes functionality for:
 
