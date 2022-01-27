@@ -10,6 +10,8 @@ The PWA Studio Code Extension brings commands and interface to VSCode that are s
 
 This documentation contains all the info you need for working with the extension, and can be navigated using the table of contents to the right :arrow_right::arrow_right::arrow_right:
 
+---
+
 ## Getting the Extension
 The PWA Builder Code extension is available on the VSCode Extension Marketplace and can be downloaded [here.](https://marketplace.visualstudio.com/items?itemName=PWABuilder.pwa-studio)
 
@@ -18,6 +20,8 @@ If you already have VS Code installed, clicking install will prompt you to open 
 You can also search the extension and download it from within VS Code. Just got to the Extensions tab and search for the extension.
 
 <img src="images/extension-marketplace.png" width=500 />
+
+---
 
 ## First Steps With the Extension
 Here are a few places to check out in the documentation if you are using the extension for the first time:
@@ -35,6 +39,7 @@ Take a look at [adding a web manifest](https://github.com/pwa-builder/pwabuilder
 <br>
 Learn how to [validate your PWA](https://github.com/pwa-builder/pwabuilder-vscode/wiki/Validate-your-PWA) and then [package it for stores.](https://github.com/pwa-builder/pwabuilder-vscode/wiki/Package-your-PWA-for-the-app-stores!)
 
+---
 
 ## Resources and Links
 Check out some of these sites to learn more about PWAs and PWA Builder!
