@@ -17,7 +17,7 @@ The PWA Builder Code extension is available on the VSCode Extension Marketplace 
 
 If you already have VS Code installed, clicking install will prompt you to open VS Code and take you right to the extension. If you don't have VS Code but want to try developing PWAs with the extension, you can download Code [here.](https://code.visualstudio.com/)
 
-You can also search the extension and download it from within VS Code. Just got to the Extensions tab and search for the extension.
+You can also search the extension and download it from within VS Code. Just go to the Extensions tab and search for the extension.
 
 <img src="images/extension-marketplace.png" width=500 />
 
