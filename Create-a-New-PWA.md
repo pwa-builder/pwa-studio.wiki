@@ -27,6 +27,6 @@ To start a new PWA using the PWA Studio interface:
 ---
 
 ## What's next?
-After generating your app, you are now ready to start coding! You can also hit `
+After generating your app, you are now ready to start coding! You can also hit `F5` in VS Code to run your PWA right after cloning. The PWA Starter will open in a standalone browser window as an installed app.
 
 You can learn more about the PWA Starter, how to develop on it, and the stack it uses at the  [PWA Starter documentation.](https://aka.ms/starter-docs)
