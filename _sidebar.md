@@ -1,24 +1,24 @@
 ## PWA Studio Documentation
 
-###[[Home]]
+[[**Home**]]
 
-###[[PWA Studio Interface]]
+[[**PWA Studio Interface**]]
 
-###[[Creating a New PWA]]
+[[**Creating a New PWA**]]
   
-###[[Convert an Existing Web App]]
+[[**Convert an Existing Web App**]]
   
-###[[Validate Your PWA]]
+[[**Validate Your PWA**]]
   
-###[[Packaging]]
+[[**Packaging**]]
   
-###[[Publish]]
+[[**Publish**]]
  
-###[[Code Snippets]]
+[[**Code Snippets**]]
   
-###[[Generate Icons]]
+[[**Generate Icons**]]
   
-###[[FAQ]]📄
+[[**FAQ**]]📄
  
 
  
