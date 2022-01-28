@@ -21,5 +21,5 @@ After selecting the PWA Studio tab, the leftmost pane of your Code window will n
 <img src="images/studio-tab-selected.png" width=800>
 <br><br>
 
-You can learn how to use the different features GUI in the various sections of the documentation.
+You can learn how to use the different functions of the GUI in the various sections of the documentation.
 
