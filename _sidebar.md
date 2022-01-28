@@ -2,15 +2,15 @@
 
 **[[Home]]**
 
-**[[Interacting with PWA Studio]]**
+**[[Using PWA Studio]]**
 
-**[[Creating a New PWA]]**
+**[[Create a New PWA]]**
   
 **[[Convert an Existing Web App]]**
   
-**[[Validate Your PWA]]**
+**[[Validate]]**
   
-**[[Packaging]]**
+**[[Package]]**
   
 **[[Publish]]**
  
