@@ -17,7 +17,7 @@ Using the interface:
 
 4. Fill out the Web Manifest form and click `Submit Manifest Options`. You can learn more about the Manifest fields [here.](https://developer.mozilla.org/en-US/docs/Web/Manifest)
 
-<img src="imgaes/../images/web-manifest-form.png" width=600>
+<img src="imgaes/../images/web-manifest-form.png" width=800>
 <br><br>
 
 After clicking submit, the extension will generate your `manifest.json` file and automatically add the required `link` tag to your `index.html`:
