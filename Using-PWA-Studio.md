@@ -5,7 +5,7 @@ You can access all of PWA Studios actions by hitting `Ctrl-Shift-P` within VSCod
 
 <img src="images/filter-commands.png" width=600>
 
-Selecting any of the commands from this menu will launch the associated PWA Studio command, and may prompt you for further input. You can learn more about how to use these commands in the other sections of the documentation/
+Selecting any of the commands from this menu will launch the associated PWA Studio command, and may prompt you for further input. You can learn more about how to use these commands in the other sections of the documentation.
 
 ---
 
