@@ -23,7 +23,7 @@ You can also search the extension and download it from within VS Code. Just go t
 
 ---
 
-## First Steps With the Extension
+## First Steps with PWA Studio
 Here are a few places to check out in the documentation if you are using the extension for the first time:
 <br>
 <br>
