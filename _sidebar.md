@@ -2,7 +2,7 @@
 
 **[[Home]]**
 
-**[[PWA Studio Interface]]**
+**[[Interacting with PWA Studio]]**
 
 **[[Creating a New PWA]]**
   
