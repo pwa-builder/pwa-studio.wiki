@@ -9,10 +9,10 @@
 **[[Convert an Existing Web App]]**
   
 **[[Validate]]**
+
+**[[Publish to the Web]]**
   
 **[[Package]]**
-  
-**[[Publish]]**
  
 **[[Code Snippets]]**
   
