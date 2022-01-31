@@ -1,13 +1,15 @@
-A PWA is a web app at its heart, so we must deploy our PWA to the web before packaging our PWA for the app stores.
+## Providing Your URL to PWA Studio
+A PWA is a web app at its heart, so we must deploy our PWA to the web before packaging our PWA for the app stores. You can provide PWA Studio with the URL associated with your app to allow for packaging and validation of your app.
 
-### Tap the PWABuilder icon on the right side of the VSCode Window.
-![The PWABuilder on the left side of VSCode](https://github.com/pwa-builder/pwabuilder-vscode/blob/main/resources/icon-view.png)
+To provide your progressive web app's URL:
 
-### At the bottom of VSCode, you should now see a `Publish to Web` button. Tap this button.
-![Quick actions at the bottom of VSCode](https://github.com/pwa-builder/pwabuilder-vscode/blob/main/resources/quick-actions.png)
+1. Hit in `ctrl-shift-P` in VS Code.
+2. Search for `PWA Studio: Set App URL`.
+3. Select `Yes` if you already have a URL.
+4. Provide the URL for your web application.
 
-### Already published your PWA using a service other than Azure Static Web Apps? This is fine, just tap `Yes` on the first prompt and then enter the URL to your PWA.
-![The publish question](https://github.com/pwa-builder/pwabuilder-vscode/blob/main/resources/publish-question.png)
+If you select `No` and don't have a URL, you will see this popup:
 
-### Ready to publish your PWA using Azure Static Web Apps? Tap `No` on the first prompt and then `Learn How` on the next prompt.
-![The learn how prompt](https://github.com/pwa-builder/pwabuilder-vscode/blob/main/resources/learn-how.png)
+<img src="images/static-web-notification.png">
+
+Click `Learn How` for more info on how to use the Azure Static Web Apps extension to publish your application to the web.
