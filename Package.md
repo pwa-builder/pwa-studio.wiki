@@ -3,7 +3,7 @@ PWAs can now be published to the Microsoft, Google, and Apple Stores, and the PW
 
 To package your application:
 
-***Optional first step:*** Validate your PWA is store-ready [using the PWA Studio UI.](Validate.md)
+***Optional first step:*** Validate if your PWA is store-ready [using the PWA Studio UI.](Validate.md)
 
 1. Hit `ctrl-shift-P` with Code open.
 2. Search for and run the command `PWA Studio: Package your PWA`.
