@@ -7,8 +7,5 @@ As with the above issue, to fix this tap the "I have a Service Worker" button in
 ### I have generated my Web Manifest / Service Worker, but devtools says my PWA does not have this asset?
 You most likely have not saved your index.html file. The extension will insert the needed html into your index.html, but you will need to hit save to save the changes.
 
-### Why are my generated Icons in base64? 
-This is currently a limitation in how we generate Icons. I am currently exploring a better solution that ALSO works cross-platform. This is a more complicated issue than it seems at first.
-
 
 
